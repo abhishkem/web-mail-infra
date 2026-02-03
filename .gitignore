@@ -1,0 +1,6 @@
+*.log
+*.swp
+*.bak
+.env
+sasl_passwd
+sasl_passwd.db
